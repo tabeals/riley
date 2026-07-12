@@ -1,0 +1,33 @@
+property_id,region,city,property_type,bedrooms,bathrooms,sqft,year_built,list_price,list_date,status
+1001,Northeast,"Hartford, CT",Single Family,1,3,1776,1991,703523,2025-12-04,Pending
+1002,Northeast,"Boston, MA",Multi-Family,1,1,1033,1987,384811,2025-10-01,Pending
+1003,Northeast,"Boston, MA",Multi-Family,3,2,3063,1995,1355670,2025-01-25,Sold
+1004,Northeast,"Hartford, CT",Multi-Family,3,2,1286,1987,592269,2025-06-04,Sold
+1005,Northeast,"Providence, RI",Single Family,3,2,3122,1993,1472971,2025-12-15,Pending
+1006,Northeast,"Boston, MA",Multi-Family,2,2.5,1850,2006,766636,2025-12-03,Sold
+1007,Northeast,"Hartford, CT",Condo,3,1,1603,1972,500694,2025-08-21,Sold
+1008,Northeast,"Boston, MA",Townhouse,3,1.5,3395,1994,1312401,2025-11-21,Sold
+1009,Midwest,"Madison, WI",Condo,3,1.5,2543,2008,482968,2025-11-23,Pending
+1010,Midwest,"Columbus, OH",Townhouse,1,1.5,781,2000,173924,2025-02-07,Pending
+1011,Midwest,"Madison, WI",Townhouse,3,3,2694,2010,689624,2025-11-15,Sold
+1012,Midwest,"Indianapolis, IN",Condo,3,3,2949,1993,646176,2025-07-19,Active
+1013,Midwest,"Indianapolis, IN",Condo,2,2.5,2671,1971,586695,2025-02-05,Sold
+1014,Midwest,"Madison, WI",Multi-Family,2,2,2213,2019,569243,2025-09-28,Sold
+1015,Midwest,"Madison, WI",Single Family,3,3,2043,1974,521270,2025-03-15,Sold
+1016,Midwest,"Madison, WI",Townhouse,2,2.5,1085,1998,274530,2025-09-20,Sold
+1017,South,"Austin, TX",Townhouse,2,2.5,2822,1960,745329,2025-08-01,Sold
+1018,South,"Charlotte, NC",Townhouse,3,1,1636,1970,367471,2025-08-27,Sold
+1019,South,"Nashville, TN",Condo,2,3,2596,1981,550169,2025-10-14,Sold
+1020,South,"Nashville, TN",Condo,3,2,3311,2007,740889,2025-09-15,Sold
+1021,South,"Austin, TX",Condo,2,2,736,1989,172260,2025-01-03,Sold
+1022,South,"Austin, TX",Single Family,1,2,940,1990,266769,2025-08-07,Pending
+1023,South,"Austin, TX",Multi-Family,3,2,2317,1984,579979,2025-11-14,Sold
+1024,South,"Charlotte, NC",Multi-Family,5,3,871,1972,215513,2025-12-11,Sold
+1025,West,"Denver, CO",Condo,3,2.5,2487,1977,728614,2025-05-15,Sold
+1026,West,"Denver, CO",Multi-Family,2,1,3321,1961,1420597,2025-04-06,Active
+1027,West,"Boise, ID",Multi-Family,3,2,890,1981,321632,2025-07-09,Active
+1028,West,"Boise, ID",Multi-Family,5,1.5,1427,1997,489805,2025-01-19,Pending
+1029,West,"Denver, CO",Townhouse,1,1,3042,2021,1027552,2025-09-06,Sold
+1030,West,"Sacramento, CA",Single Family,2,1,3087,1968,1299705,2025-04-13,Sold
+1031,West,"Sacramento, CA",Condo,1,2.5,985,2013,309451,2025-10-17,Sold
+1032,West,"Boise, ID",Condo,3,1.5,1737,2010,463395,2025-11-10,Active

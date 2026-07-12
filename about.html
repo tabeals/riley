@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About | Riley</title>
+<meta name="description" content="Riley's background, education, and resume — aspiring data analyst focused on Python, SQL, and database design.">
+<link rel="stylesheet" href="css/style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="navbar container">
+    <a href="index.html#top" class="logo">Riley<span>.</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html" class="active">About</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="mailto:riley@example.com" class="btn-nav">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="container">
+      <p class="eyebrow">About</p>
+      <h1>Background &amp; Resume</h1>
+      <p>A little about how I got into data, plus a quick-reference resume.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container about-columns">
+      <div>
+        <h2 class="section-title">Background</h2>
+        <p style="color:var(--text-muted); margin-bottom: 24px;">
+          I got interested in data analytics through a habit of digging into spreadsheets and box
+          scores just to answer my own questions — which turned into learning SQL, then Python, then
+          how to actually design a database instead of just querying one someone else built. Since
+          then I've worked through practice projects that mirror real analyst work: pulling data from
+          an API, cleaning a messy CSV, designing a normalized schema, and writing the reporting SQL
+          on top of it. I'm currently focused on building a portfolio of end-to-end projects across a
+          few different industries — sports, healthcare, and real estate — so I can show the same
+          process applied to different kinds of data.
+        </p>
+
+        <h2 class="section-title">Timeline</h2>
+        <ul class="timeline">
+          <li>
+            <div class="tl-date">2026</div>
+            <h4>Independent Data Analytics Projects</h4>
+            <p>Built end-to-end ETL and reporting projects for NHL, healthcare, and real estate sample datasets using Python and MySQL.</p>
+          </li>
+          <li>
+            <div class="tl-date">2025</div>
+            <h4>SQL &amp; Database Design Fundamentals</h4>
+            <p>Focused study on relational schema design, normalization, and analytical SQL — window functions, joins, and aggregation.</p>
+          </li>
+          <li>
+            <div class="tl-date">2024</div>
+            <h4>Started Learning Python &amp; Data Analysis</h4>
+            <p>Began with Python fundamentals and pandas, working through small data-cleaning and analysis exercises.</p>
+          </li>
+        </ul>
+      </div>
+
+      <div class="resume-card">
+        <h3>Riley — Data Analyst (Sample Resume)</h3>
+        <p class="resume-sub">Placeholder resume content — swap in real experience &amp; education.</p>
+
+        <div class="resume-section">
+          <h4>Summary</h4>
+          <p style="color:var(--text-muted); font-size:0.92rem;">
+            Entry-level data analyst with hands-on project experience in Python, SQL, and MySQL
+            database design. Comfortable taking a project from raw data to a finished, queryable
+            database and a set of analytical reports.
+          </p>
+        </div>
+
+        <div class="resume-section">
+          <h4>Skills</h4>
+          <div class="resume-tags">
+            <span>Python</span>
+            <span>Pandas</span>
+            <span>SQL</span>
+            <span>MySQL</span>
+            <span>Database Design</span>
+            <span>ETL</span>
+            <span>Data Cleaning</span>
+            <span>Jupyter</span>
+          </div>
+        </div>
+
+        <div class="resume-section">
+          <h4>Projects</h4>
+          <ul>
+            <li><strong>NHL Data Pipeline</strong> — API ingestion &amp; normalized MySQL schema</li>
+            <li><strong>Patient Segmentation Analytics</strong> — CSV ingestion &amp; risk reporting</li>
+            <li><strong>Real Estate Market Analytics</strong> — listings dataset &amp; pricing reports</li>
+          </ul>
+        </div>
+
+        <div class="resume-section">
+          <h4>Education</h4>
+          <ul>
+            <li><strong>Placeholder University</strong> — Degree / Program, Expected Year</li>
+          </ul>
+        </div>
+
+        <div class="resume-download">
+          <a href="files/Riley_Resume.pdf" class="btn btn-primary" download>Download Resume (PDF)</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; <span id="year"></span> Riley. Sample portfolio built with HTML, CSS &amp; JS.</p>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
